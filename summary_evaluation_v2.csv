@@ -1,0 +1,2 @@
+test_id,model,word_count,within_120_words,complete,unsupported_or_inaccurate_claims,important_omissions,result
+SUM001,Qwen2.5-0.5B-Instruct-LoRA-v2,102,True,True,2,4,Partially faithful

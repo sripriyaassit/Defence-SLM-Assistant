@@ -1,0 +1,20 @@
+{
+  "test_rows": 107,
+  "covered_rows": 97,
+  "unsupported_rows": 10,
+  "exact_matches": 97,
+  "coverage": 0.9065,
+  "accuracy_all_rows": 0.9065,
+  "accuracy_on_covered_rows": 1.0,
+  "unsupported_acronym_types": [
+    "AFFDF",
+    "AoN",
+    "GSQR",
+    "IDDM",
+    "L1",
+    "QR",
+    "RFI",
+    "ToT"
+  ],
+  "warning": "Dictionary baseline only. This does not measure SLM accuracy or contextual disambiguation."
+}

@@ -1,0 +1,6 @@
+{
+    "device": "NVIDIA Tesla T4",
+    "generated_tokens": 13,
+    "inference_time_seconds": 1.425,
+    "generation_speed_tokens_per_second": 9.12
+}

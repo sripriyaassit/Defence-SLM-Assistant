@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.cache/
+data/raw/
+data/processed/*
+!data/processed/acronym_dataset.csv
+data/test/summarization_test.csv

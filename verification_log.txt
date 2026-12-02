@@ -1,0 +1,17 @@
+Automated verification
+======================
+Python syntax compilation: PASS (demo.py, evaluate_acronyms.py)
+Interactive demo acronym smoke test: PASS (SPARSH dictionary lookup; unknown acronym; refusal)
+Unit tests: PASS (4 tests)
+  - known acronym expansion
+  - unknown acronym handling
+  - multiple acronym handling
+  - 25 safety-guard prompt classifications
+Acronym dictionary evaluation: PASS
+  - Test rows: 107
+  - Covered: 97
+  - Exact matches: 97
+  - Unsupported: 10 rows across 8 acronym types
+  - Coverage-adjusted exact match: 90.65%
+  - Conditional exact match among covered rows: 100%
+Note: all acronym metrics are for the dictionary baseline, not the SLM.

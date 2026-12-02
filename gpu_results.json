@@ -1,0 +1,6 @@
+{
+    "GPU": "Tesla T4",
+    "GPU_capacity_GB": 15,
+    "peak_allocated_GB": 7.206,
+    "peak_reserved_GB": 13.369
+}
